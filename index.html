@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Çipil</title>
+    <style>
+        /* Modern ve temiz bir görünüm için temel CSS sıfırlama */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #0f172a; /* Modern koyu tema */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow: hidden;
+        }
+
+        /* "Çipil" yazısı için stil ve animasyon */
+        .cipil-text {
+            font-size: clamp(3rem, 15vw, 10rem);
+            font-weight: 900;
+            color: #38bdf8;
+            text-transform: uppercase;
+            letter-spacing: 0.5rem;
+            cursor: default;
+            user-select: none;
+            position: relative;
+            animation: pulse 3s ease-in-out infinite alternate;
+            text-shadow: 0 0 20px rgba(56, 189, 248, 0.4);
+        }
+
+        /* Parlama ve hafif büyüme animasyonu */
+        @keyframes pulse {
+            0% {
+                transform: scale(0.98);
+                text-shadow: 0 0 15px rgba(56, 189, 248, 0.3);
+            }
+            100% {
+                transform: scale(1.02);
+                text-shadow: 0 0 30px rgba(56, 189, 248, 0.8), 0 0 50px rgba(56, 189, 248, 0.4);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1 class="cipil-text">Çipil</h1>
+
+</body>
+</html>
